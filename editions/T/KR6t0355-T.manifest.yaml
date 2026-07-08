@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0355/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0355/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0355_001-T.yaml, hash: 'sha256:ba87bb688127971ec6fface6eb0e4fd58d79ca2dd4a03f2fec3d5f3d89e39517'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0355_001-T.markers.yaml, hash: 'sha256:9a8f8ffa8b05693006894b739461fa0786694ea0cddbb8331e97783b09fdb926'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1162
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0355_T_001-0654a20.h.1
+    span:
+    - body
+    - 0
+    - 1162
+  label: 入出二門偈頌
+  type: section
+  level: 2
+metadata:
+  title: 入出二門偈頌
+  identifiers:
+    krp: KR6t0355
+    canon: T
+    vol: '83'
+    'no': '2649'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0355.xml
+  edition:
+    short: T
+hash: sha256:c9ecec469072dca381a979db2f7a37414d0ecd4a3a7e3b14412133e3e0676bc2
